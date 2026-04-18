@@ -2,6 +2,6 @@
 
 ## Please view the pages below:
 
-[[Development Versions]]
+[[Development Versions and Credits]]
 
-[[Credits]] (Partner is anonymous)
+[[Extensive Credits]] (Partner is anonymous)
