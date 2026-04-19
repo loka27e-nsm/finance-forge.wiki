@@ -5,3 +5,5 @@
 [[Development Versions and Credits]]
 
 [[Extensive Credits]] (Partner is anonymous)
+
+[[References and Resources]]
