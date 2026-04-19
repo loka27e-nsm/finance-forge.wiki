@@ -1,11 +1,11 @@
 ## >>Version 2.0: Loka27e<<
 
-Piechart Improvement: _Loka27e and AI Assistance_
+_Piechart Improvement_: Loka27e and AI Assistance
 
-Other Backend and Frontend Improvement: _Loka27e_
+_Other Backend and Frontend Improvement_: Loka27e
 
 ## >>Version 1.0: Loka27e & Partner<<
 
-Quest Backend and Frontend: _Partner_
+_Quest Backend and Frontend_: Partner
 
-Other Backend and Frontend: _All_
+_Other Backend and Frontend_: All
