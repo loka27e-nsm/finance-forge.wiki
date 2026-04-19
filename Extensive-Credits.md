@@ -1,13 +1,9 @@
-## >>Version 2.0: Loka27e-ncsm<<
+## >>Version 2.0: Loka27e<<
 
-Loka27e-nsm [Gemini AI Assisted]:
-* Frontend and Backend Improvement
-* Piechart Improvement
+Piechart Improvement: Loka27e and AI Assistance
+Other Backend and Frontend Improvement: Loka27e
 
-## >>Version 1.0: Loka27e-nsm & Partner<<
+## >>Version 1.0: Loka27e & Partner<<
 
-Partner:
-* Quest Frontend and Backend
-
-Both:
-* Other Backend and Frontend
+Quest Backend and Frontend: Partner
+Other Backend and Frontend: All
