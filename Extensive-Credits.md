@@ -1,6 +1,6 @@
 ## >>Version 2.0: Loka27e-ncsm<<
 
-Loka27e-nsm and Gemini AI:
+Loka27e-nsm [Gemini AI and ChatGPT Assisted]:
 * Frontend and Backend Improvement
 * Piechart Improvement
 
