@@ -1,10 +1,10 @@
-## >>Version 2.0: Loka27e<<
+## >>Version 2.0: Eeshan <<
 
-_Piechart Improvement_: Loka27e and Gemini AI
+_Piechart Improvement_: Eeshan and Gemini AI
 
-_Other Backend and Frontend Improvement_: Loka27e
+_Other Backend and Frontend Improvement_: Eeshan 
 
-## >>Version 1.0: Loka27e & Partner<<
+## >>Version 1.0: Eeshan & Partner<<
 
 _Quest Backend and Frontend_: Partner
 
