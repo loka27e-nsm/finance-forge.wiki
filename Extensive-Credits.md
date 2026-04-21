@@ -1,20 +1,18 @@
 ## >>Version 2.0: Loka27e-nsm <<
 
-* _Piechart Improvement_: Loka27e-nsm and Gemini AI
-
-* _TableRow Removal_: Loka27e-nsm
+| Feature | Primary Developers |
+| :--- | :--- |
+| **Piechart Improvement** | Loka27e-nsm and Gemini AI |
+| **TableRow Removal** | Loka27e-nsm |
 
 ## >>Version 1.0: Loka27e-nsm & Partner<<
 
-* _Quest Backend and Frontend_: Partner
-
-* _Table Backend_: Loka27e-nsm
-
-* _Table Frontend_: Both
-
-* _Piechart Backend and Frontend_: Both
-
-* _Logging Backend and Frontend_: Both
-
-* _Overall UI Elements_: Both
+| Feature | Primary Developers |
+| :--- | :--- |
+| **Quest Backend** | Partner |
+| **Table Backend** | Loka27e-nsm |
+| **Table Frontend** | Both |
+| **Piechart Backend and Frontend** | Both |
+| **Logging Backend and Frontend** | Both |
+| **Main UI Design** | Both |
 
