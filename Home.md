@@ -7,3 +7,9 @@
 [[Extensive Credits]] (Partner is anonymous)
 
 [[References and Resources]]
+
+[[Journal/Backlog]]
+
+[[Why I Made This]]
+
+[[Skills I learned]]
