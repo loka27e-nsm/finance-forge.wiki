@@ -1,6 +1,7 @@
 ### Version 2.0 (Independent development)
 **Features**
 - Users can remove their logged expenses
+
 **Interface**
 - Piechart now shows when no expense is logged
 ### Version 1.0 (Group Project In Class)
@@ -11,6 +12,7 @@
 - Users can set budget goals (ie. save $200 by end of month)
 - Users can track their progress in goals
 - Users log in revenue (salary, wage, paycheck,grant, etc.)
+
 **Interface**
 - The program outputs a message based on user dollar input-- slightly modified. Instead of a message, we have a table that updates
 - A dashboard showing the above to make the experience appealing
