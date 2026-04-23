@@ -4,8 +4,6 @@
 
 [[Development Versions and Credits]]
 
-[[Extensive Credits]]
-
 [[References and Resources]]
 
 [[Journal/Backlog]]
