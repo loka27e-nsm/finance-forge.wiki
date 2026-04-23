@@ -12,4 +12,4 @@
 
 [[Why I Made This]]
 
-[[Skills I learned]]
+[[Common Issues and How To Fix]]
