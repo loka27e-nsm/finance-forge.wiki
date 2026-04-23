@@ -1,10 +1,10 @@
-### Version 2.0 (Independent development)
+### Version 2.0 (Independent development) 3/13/2026
 **Features**
 - Users can remove their logged expenses
 
 **Interface**
 - Piechart now shows when no expense is logged
-### Version 1.0 (Group Project In Class)
+### Version 1.0 (Group Project In Class) 12/9/2025
 **Features**
 - Users can log their expenses
 - Users can track their progress in quests
