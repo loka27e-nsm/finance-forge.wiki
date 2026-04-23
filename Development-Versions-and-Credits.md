@@ -1,7 +1,7 @@
-### Version 2.0 (Solo development)
+### Version 2.0 (Independent development)
 - Users can remove their logged expenses
 - Piechart now shows when no expense is logged
-### Version 1.0 (With a partner from class)
+### Version 1.0 (Group Project In Class)
 - Users can log their expenses
 - Users can track their progress in quests
 - Users can browse quests
