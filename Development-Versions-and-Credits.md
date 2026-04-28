@@ -1,3 +1,5 @@
+### Version 2.1 Coming Soon
+
 ### Version 2.0 (Independent development) 3/13/2026
 **Features**
 - Users can remove their logged expenses
