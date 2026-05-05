@@ -1,4 +1,8 @@
-### Version 2.1 Coming Soon
+### Version 3.0 Coming Soon
+
+### Version 2.1 5/5/2026
+- Users can now download the files
+- Users can now run it in the terminal using the README
 
 ### Version 2.0 (Independent development) 3/13/2026
 **Features**
