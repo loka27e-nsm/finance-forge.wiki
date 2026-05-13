@@ -11,3 +11,5 @@
 [[Why I Made This]]
 
 [[Common Issues and How To Fix]]
+
+[[Credits]]
