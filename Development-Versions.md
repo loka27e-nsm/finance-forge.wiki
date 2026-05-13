@@ -5,6 +5,7 @@
 - Users can now download the files
 - Users can now run it in the terminal using the README
 
+***
 ### Version 2.0 (Independent development) 3/13/2026
 **Features**
 - Users can remove their logged expenses
