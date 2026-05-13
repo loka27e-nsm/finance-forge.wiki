@@ -1,7 +1,7 @@
 ## Credits
 
-V2.0 and Above Programming: Eeshan
+V2.0 and Above Backend/Frontend/DevOps: Eeshan
 
 V2.0 and Above Assistance: Gemini and ChatGPT 
 
-V1.0 Programmer: Eeshan and Partner
+V1.0 Backend/Frontend/DevOp: Eeshan and Partner
