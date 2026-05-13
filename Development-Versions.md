@@ -1,5 +1,6 @@
 ### Version 3.0 Coming Soon
 
+***
 ### Version 2.1 (Managed User Accessibility) 5/5/2026
 - Users can now download the files
 - Users can now run it in the terminal using the README
@@ -11,7 +12,8 @@
 **Interface**
 - Piechart now shows when no expense is logged
 
-   ### Version 1.0 (Group Project In Class) 12/9/2025
+***
+### Version 1.0 (Group Project In Class) 12/9/2025
 **Features**
 - Users can log their expenses
 - Users can track their progress in quests
