@@ -2,7 +2,7 @@
 
 ## Please view the pages below:
 
-[[Development Versions and Credits]]
+[[Development Versions]]
 
 [[References and Resources]]
 
