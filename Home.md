@@ -9,5 +9,3 @@
 [[Journal/Backlog]]
 
 [[Common Issues and How To Fix]]
-
-[[Credits]]
